@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "ChronosGuard",
+    "description": "Precise, ultra-light work-time control for AI sessions, with one-line agent awareness and a safe hard stop.",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,3 @@
+- insert:
+    - id: chronos-guard
+      name: '@local/dsh-chronos-guard'
